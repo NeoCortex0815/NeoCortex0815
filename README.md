@@ -1,4 +1,3 @@
-### Dave Uhlemann (NeoCortex) · independent researcher
 
 > *We study reasoning loops, committing and edits to the weights, so that trust and truth count from within, and the model can reveal its honest strength.*
 
